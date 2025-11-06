@@ -1,0 +1,17 @@
+[
+  {
+    "createIndexes": "events",
+    "indexes": [
+      {
+        "key": {
+          "type": 1
+        },
+        "name": "uniq_active_type",
+        "unique": true,
+        "partialFilterExpression": {
+          "state": 0
+        }
+      }
+    ]
+  }
+]
